@@ -4,7 +4,7 @@
 
 ## Start with the complete archive
 
-**Update for release 1.03.3:** the Full archive still contains APK 1.01. For a new build, download [HL2VR-Standalone-1.03.3.apk](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.03.3/HL2VR-Standalone-1.03.3.apk), rename it to `hl2quest-vr.apk` and replace the bundled APK. Keep existing game data; the updated launcher prepares its VR resources automatically. [Release notes](../RELEASE_NOTES_1.03.3.md).
+**Update for release 1.03.4:** the Full archive still contains APK 1.01. For a new build, download [HL2VR-Standalone-1.03.4.apk](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.03.4/HL2VR-Standalone-1.03.4.apk), rename it to `hl2quest-vr.apk` and replace the bundled APK. Keep existing game data; the updated launcher prepares its VR resources automatically. [Release notes](../RELEASE_NOTES_1.03.4.md).
 
 **[Download HL2Quest-Cache-Builder-1.01-Full.zip — 752 MB](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.01/HL2Quest-Cache-Builder-1.01-Full.zip)** · [SHA-256 checksum](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.01/HL2Quest-Cache-Builder-1.01-Full.zip.sha256) · [Пошагово на русском](#полный-архив-пошагово)
 
@@ -135,7 +135,7 @@ The included APK is the **regular GitHub edition**. If you use [SideQuest Editio
 
 ## Полный архив: пошагово
 
-**Для релиза 1.03.3:** Full-архив содержит APK 1.01. Для новой сборки скачайте [HL2VR-Standalone-1.03.3.apk](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.03.3/HL2VR-Standalone-1.03.3.apk), переименуйте в `hl2quest-vr.apk` и замените вложенный APK. Игровые данные сохраняйте; новые VR-ресурсы подготовит лаунчер. Для SideQuest устанавливайте отдельный [APK SideQuest 1.03.3](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/tag/1.03.3-sidequest).
+**Для релиза 1.03.4:** Full-архив содержит APK 1.01. Для новой сборки скачайте [HL2VR-Standalone-1.03.4.apk](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.03.4/HL2VR-Standalone-1.03.4.apk), переименуйте в `hl2quest-vr.apk` и замените вложенный APK. Игровые данные сохраняйте; новые VR-ресурсы подготовит лаунчер. Для SideQuest устанавливайте отдельный [APK SideQuest 1.03.4](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/tag/1.03.4-sidequest).
 
 1. Скачайте **[HL2Quest-Cache-Builder-1.01-Full.zip — 752 МБ](https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/download/1.01/HL2Quest-Cache-Builder-1.01-Full.zip)** и распакуйте **весь** архив. Откройте полученную папку `HL2Quest-Cache-Builder-1.01-Full`. Не запускайте BAT из окна архиватора и не переносите его отдельно от `tools`.
 2. Установите **Python 3.10+**. В Windows включите Python Launcher/добавление в PATH при установке и заново откройте терминал. Пакеты pip не нужны. Python в Full-архив не входит.
